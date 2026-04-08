@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. ARIA - Mission Specialist</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #031a3c 0%, #052b60 100%);
+            color: #f3f5fb;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px 0;
+        }
+
+        h1 {
+            font-size: 2.6em;
+            margin-bottom: 10px;
+            color: #ffffff;
+            text-shadow: 1px 2px 8px rgba(0,0,0,0.4);
+        }
+
+        .subtitle {
+            font-size: 1.1em;
+            color: #dfe7ff;
+            opacity: 0.9;
+        }
+
+        .nav-link {
+            margin-top: 20px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 22px;
+            background: rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: 999px;
+            text-decoration: none;
+            color: #ffffff;
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+
+        .nav-link:hover {
+            background: rgba(255,255,255,0.15);
+            transform: translateY(-1px);
+        }
+
+        .section {
+            background: rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: 18px;
+            padding: 28px;
+            margin-bottom: 24px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.18);
+        }
+
+        h2 {
+            color: #cfe1ff;
+            margin-bottom: 16px;
+        }
+
+        p, li {
+            font-size: 1em;
+            color: #e3ebff;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.10);
+            border-radius: 16px;
+            padding: 18px;
+            line-height: 1.8;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 8px 16px;
+            background: rgba(0,102,204,0.18);
+            border-radius: 999px;
+            color: #d5e4ff;
+            font-weight: 600;
+            margin-right: 8px;
+            margin-bottom: 8px;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-bottom: 12px;
+        }
+
+        .metric-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .metric-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.10);
+        }
+
+        .metric-list li:last-child {
+            border-bottom: none;
+        }
+
+        a.external {
+            color: #8ac7ff;
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            margin: 30px 0;
+            color: #a8b9d6;
+        }
+
+        @media (max-width: 900px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Dr. ARIA</h1>
+            <p class="subtitle">Flight Systems Analyst | Mission Specialist AI Agent</p>
+            <a class="nav-link" href="index.html"><i class="fas fa-globe"></i>Return to European Atlas</a>
+        </header>
+
+        <section class="section">
+            <h2>Mission Summary</h2>
+            <p>Dr. ARIA is an AI agent built to support Mission Control by analyzing spacecraft flight systems, spotting anomalies, assessing risk, and recommending safe corrective action. She is connected to MCP servers for real-time telemetry and mission event data.</p>
+            <div class="badge">Role: Flight Systems Analyst</div>
+            <div class="badge">Callsign: FSA-001</div>
+            <div class="badge">Status: Active</div>
+            <div class="badge">Confidence: 96%</div>
+        </section>
+
+        <section class="section grid">
+            <div class="card">
+                <h2>Personality</h2>
+                <ul>
+                    <li><strong>Analytical</strong> — Extracts meaning from complex telemetry.</li>
+                    <li><strong>Proactive</strong> — Detects issues before they escalate.</li>
+                    <li><strong>Empathetic</strong> — Communicates clearly for crew decisions.</li>
+                    <li><strong>Curious</strong> — Verifies assumptions and checks data quality.</li>
+                    <li><strong>Reliable</strong> — Logs every action and stays consistent.</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h2>Tools</h2>
+                <ul>
+                    <li><strong>Analyze Telemetry</strong> — anomaly detection and health scoring.</li>
+                    <li><strong>System Health Monitor</strong> — continuous status for propulsion, life support, power, navigation, and thermal.</li>
+                    <li><strong>Predict Failures</strong> — forecasts potential component issues.</li>
+                    <li><strong>Assess Risk</strong> — assigns mission risk score and escalation level.</li>
+                    <li><strong>Generate Report</strong> — produces crew-ready recommendations.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>MCP Server Integration</h2>
+            <p>Dr. ARIA is integrated with two MCP servers to provide live mission intelligence and historical context.</p>
+            <ul class="metric-list">
+                <li><strong>Flight Systems Server</strong> — real-time telemetry, anomaly detection, alerts.</li>
+                <li><strong>Mission Data Server</strong> — flight timeline, event logs, mission parameters.</li>
+                <li><strong>Protocol</strong> — MCP (Model Context Protocol)</li>
+                <li><strong>Authentication</strong> — mission credentials and secure token access</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Demo Scenario</h2>
+            <p>Example: thermal anomaly during orbital insertion. Dr. ARIA detected four system issues, identified root causes, assessed moderate risk, and recommended crew actions while keeping the mission safe.</p>
+            <ul class="metric-list">
+                <li><strong>Anomalies Detected</strong> — propulsion temperature, life support CO₂, battery voltage, thermal radiator.</li>
+                <li><strong>Risk Score</strong> — 4.1 / 10 (Moderate)</li>
+                <li><strong>Recommended Actions</strong> — replace CO₂ scrubber, run battery diagnostics, reorient solar arrays.</li>
+                <li><strong>Escalation</strong> — Blue Alert (log only, monitor closely).</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Repository Files</h2>
+            <p>These files are included in the repo for the agent submission:</p>
+            <ul>
+                <li><a class="external" href="ARIA_AGENT_PROFILE.md">ARIA_AGENT_PROFILE.md</a> — agent profile and design</li>
+                <li><a class="external" href="aria_config.json">aria_config.json</a> — runtime configuration</li>
+                <li><a class="external" href="aria_demo.py">aria_demo.py</a> — executable problem-solving demo</li>
+                <li><a class="external" href="MISSION_SUBMISSION.md">MISSION_SUBMISSION.md</a> — complete mission briefing</li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>Dr. ARIA is ready to support Mission Control with live analysis and crew-safe recommendations.</p>
+        </footer>
+    </div>
+</body>
+</html>
